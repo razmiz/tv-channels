@@ -455,3 +455,5 @@ http://192.168.1.227:8097/plu_5cf96d351652631e36d4331f.m3u8
 http://192.168.1.227:8097/plu_5ca672f515a62078d2ec0ad2.m3u8
 #EXTINF:-1 tvg-id="BestofMTV.se@SE" tvg-logo="https://images.pluto.tv/channels/632aff5e44111b00076ad9b1/colorLogoPNG_1767773210944.png" group-title="MTV" x-list="world" x-group="Entertainment" x-was="https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8",Best of MTV
 http://192.168.1.227:8097/plu_632afdf820e83e000710ea12.m3u8
+#EXTINF:-1 tvg-id="Baby.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png" group-title="New" x-list="il" x-group="Undefined",Baby (1080p) [Geo-blocked]
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8
